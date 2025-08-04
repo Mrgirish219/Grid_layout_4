@@ -1,0 +1,136 @@
+/* *{
+    margin: 0;
+    padding: 0.3rem;
+    box-sizing: border-box;
+}
+.contener{
+    display: grid;
+    grid-template-areas: 'logo logo logo logo navbar navbar'
+                        'body body body body body body'
+                        'box1 box1 box2 box2 box3 box3'
+                        'foot foot foot foot foot foot';
+    gap: 0.4rem;
+}
+
+header{
+    background-color: plum;
+    grid-area: logo;
+    height: 2rem;
+}
+nav{
+    background-color: tomato;
+    grid-area: navbar;
+    height: 2rem;
+}
+main{
+   
+    grid-area: body;
+}
+section{
+    height: 50vh;
+}
+
+.box1 {
+  background-color: #ba56f6;
+  grid-area: box1;
+}
+.box2 {
+  background-color: #ff6161;
+  grid-area: box2;
+}
+.box3 {
+  background-color: #505cca;
+  grid-area: box3;
+}
+footer {
+  background-color: rgb(36, 35, 35);
+  grid-area: foot;
+  height: 2rem;
+  
+}
+.box{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 1rem;
+    row-gap: 1rem;
+    column-gap: 2rem;
+}
+.box>div{
+    height: 4rem;
+    width: 6rem;
+    background-color: aqua;
+    
+}
+ */
+
+ * {
+  margin: 0;
+  padding: 0.3rem;
+  box-sizing: border-box;
+}
+
+.contener {
+  display: grid;
+  grid-template-areas:
+    'logo logo logo logo navbar navbar'
+    'body body body body body body'
+    'box1 box1 box2 box2 box3 box3'
+    'foot foot foot foot foot foot';
+  grid-template-columns: repeat(6, 1fr); /* 6 equal columns */
+  gap: 0.4rem;
+}
+
+/* Layout Sections */
+header {
+  background-color: plum;
+  grid-area: logo;
+  height: 3.5rem;
+}
+
+nav {
+  background-color: tomato;
+  grid-area: navbar;
+  height: 3.5rem;
+}
+
+main {
+  grid-area: body;
+}
+
+section {
+  height: 40vh;
+}
+
+/* Box Areas */
+.box1 {
+  background-color: #ba56f6;
+  grid-area: box1;
+}
+.box2 {
+  background-color: #ff6161;
+  grid-area: box2;
+}
+.box3 {
+  background-color: #505cca;
+  grid-area: box3;
+}
+
+footer {
+  background-color: rgb(36, 35, 35);
+  grid-area: foot;
+  height: 3rem;
+}
+
+/* Grid inside main content */
+.box {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  gap: 1rem;
+}
+
+/* Each small box inside .box */
+.box > div {
+  height: 3rem;
+  width: 4rem;
+  background-color: aqua;
+}
